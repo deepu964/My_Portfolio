@@ -37,7 +37,7 @@ export const projects = [
       "Cloudinary"
     ],
     liveUrl: "https://chronox-watches.onrender.com",
-    githubUrl: "https://github.com/deepu964"
+    githubUrl: "https://github.com/deepu964/ChronoX-Watches"
   },
   {
     id: "sedx",
@@ -76,7 +76,7 @@ export const projects = [
       "Vitest"
     ],
     liveUrl: null, // Internal enterprise system
-    githubUrl: "https://github.com/deepu964"
+    githubUrl: "https://github.com/Buildathon-HireD-Brototype-2026/SEDx"
   },
   {
     id: "collabs",
@@ -114,7 +114,7 @@ export const projects = [
       "Tailwind CSS"
     ],
     liveUrl: "https://collab-s.vercel.app/",
-    githubUrl: "https://github.com/deepu964"
+    githubUrl: "https://github.com/deepu964/CollabS"
   },
   {
     id: "smart-money",

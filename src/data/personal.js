@@ -7,12 +7,13 @@ export const personalInfo = {
   tagline: "I build practical web applications with JavaScript and the MERN stack.",
   bio: "Full Stack Developer with a background in Mechanical Engineering and CNC machine programming. Through intensive self-learning and technical reviews, I transitioned into software development, learning programming fundamentals and building practical applications with Node.js, Express, MongoDB, and React.",
   email: "deepakmv964@gmail.com",
+  phone: "+91 7306203252",
   location: "Kerala, India",
   availability: "Open to Full-Time Developer Roles & Opportunities",
   socials: {
     github: "https://github.com/deepu964",
     linkedin: "https://linkedin.com/in/deepak--mv",
-    portfolio: "https://github.com/deepu964"
+    portfolio: "https://deepak-portfolio-eta-cyan.vercel.app"
   },
   currentFocus: [
     "Strengthening Full Stack JavaScript & TypeScript knowledge",
