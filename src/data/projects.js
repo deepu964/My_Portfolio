@@ -150,7 +150,7 @@ export const projects = [
       "Tailwind CSS",
       "Vite"
     ],
-    liveUrl: "https://github.com/deepu964",
-    githubUrl: "https://github.com/deepu964"
+    liveUrl: "https://smart-money-management-nine.vercel.app/",
+    githubUrl: "https://github.com/deepu964/Smart-Money-Management"
   }
 ];
