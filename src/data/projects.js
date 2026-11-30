@@ -48,7 +48,7 @@ export const projects = [
     category: "B2B Partner Portal",
     role: "Frontend Implementation Engineer",
     shortDescription: "An enterprise B2B partner portal for freight booking, automated recurring shipment schedules, and real-time fleet corridor tracking.",
-    image: "/sedx-dashboard.png",
+    image: "/sedx-dashboard.jpg",
     about: "Sedx is a B2B transportation and logistics management platform developed for high-volume enterprise cargo operations. My work focused specifically on the B2B Client Partner Portal, implementing client-facing workflows for recurring cargo schedules, dispatch rescheduling negotiations, and live corridor map telemetry.",
     keyFeatures: [
       "B2B self-service cargo booking with cargo specifications and pickup/dropoff requirements.",
@@ -125,7 +125,7 @@ export const projects = [
     category: "Personal Finance",
     role: "Full Stack Developer",
     shortDescription: "A personal finance web application with automatic 50/30/20 budget allocations, expense tracking, and dynamic spending insights.",
-    image: "/smart-money-home.png",
+    image: "/smart-money-home.jpg",
     about: "Smart Money Manager is a modern personal finance and expense analytics web application built with React 19, Node.js, Express, and Firebase. It provides an intuitive 50/30/20 budgeting system (50% Needs, 30% Wants, 20% Savings) to give users transparent visibility into daily spending and cashflow trends.",
     keyFeatures: [
       "Automated 50/30/20 budgeting framework calculating Needs, Wants, and Savings targets from monthly income.",
