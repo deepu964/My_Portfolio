@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { FileText, Menu, X } from "lucide-react";
+import { personalInfo } from "../data/personal";
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -14,12 +15,13 @@ export default function Navbar() {
 
   return (
     <nav className="site-navbar">
-      {/* Brand Monogram */}
-      <Link to="/" className="site-logo" aria-label="Deepak Home" onClick={() => setMobileMenuOpen(false)}>
-        <span className="brand-logo-mark">
-          <span className="brand-letter-d">D</span>
-          <span className="brand-dot-orange"></span>
-        </span>
+      {/* Brand Logo */}
+      <Link to="/" className="site-logo" aria-label="Deepak MV Home" onClick={() => setMobileMenuOpen(false)}>
+        <svg width="28" height="28" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <path d="M13 7C13 7 18 13.5 18 22C18 30.5 13 37 13 37C13 37 8 30.5 8 22C8 13.5 13 7 13 7Z" fill="#0F172A" />
+          <path d="M16 8C25 8 36 13.5 36 22C36 30.5 25 36 16 36C22 30.5 27 26.5 27 22C27 17.5 22 13.5 16 8Z" fill="#52525B" />
+        </svg>
+        <span className="site-logo-title">{personalInfo.fullName}</span>
       </Link>
 
       {/* Desktop Navigation Links */}

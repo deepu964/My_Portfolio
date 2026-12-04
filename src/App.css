@@ -75,12 +75,21 @@ a {
 .site-logo {
   display: flex;
   align-items: center;
+  gap: 10px;
   text-decoration: none;
   transition: transform 0.2s ease;
 }
 
 .site-logo:hover {
-  transform: scale(1.05);
+  transform: scale(1.03);
+}
+
+.site-logo-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--text-main);
+  letter-spacing: -0.02em;
+  line-height: 1;
 }
 
 .brand-logo-mark {
