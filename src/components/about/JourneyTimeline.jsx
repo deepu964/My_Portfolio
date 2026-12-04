@@ -38,14 +38,14 @@ export default function JourneyTimeline() {
     },
     {
       stepNumber: "02",
-      title: "CNC Machine Operation",
-      description: "Learned CNC machine operation and programming through practical experience.",
+      title: "CNC Operation & Programming",
+      description: "Gained hands-on experience in CNC machine operation and programming, working with precision coordinates and structured logic.",
       icon: Cog
     },
     {
       stepNumber: "03",
       title: "Career Transition",
-      description: "Decided to explore programming and move into software development.",
+      description: "Inspired by the programming logic behind CNC machines, decided to transition into full-time software development.",
       icon: Compass
     },
     {

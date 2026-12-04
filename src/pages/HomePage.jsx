@@ -48,7 +48,7 @@ export default function HomePage() {
 
             {/* Description */}
             <p className="hero-lead-text">
-              From mechanical engineering and CNC operations to software development. I build practical web applications with <strong>JavaScript</strong> and the <strong>MERN</strong> stack.
+              From mechanical engineering and CNC machine operation & programming to software development. I build practical web applications with <strong>JavaScript</strong> and the <strong>MERN</strong> stack.
             </p>
 
             {/* Action Buttons */}

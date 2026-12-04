@@ -28,7 +28,7 @@ export default function AboutHero() {
 
           {/* Description */}
           <p className="about-lead-desc">
-            I'm Deepak, a Full Stack Developer who transitioned from Mechanical Engineering and CNC operations into software development. Today, I build practical web applications using the MERN stack.
+            I'm Deepak, a Full Stack Developer who transitioned from Mechanical Engineering and CNC machine operation & programming into software development. Writing CNC programs sparked my interest in logic and problem-solving, leading me to build practical web applications with the MERN stack.
           </p>
 
           {/* Quote Box */}

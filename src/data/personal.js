@@ -5,7 +5,7 @@ export const personalInfo = {
   badge: "Full Stack Developer",
   headline: "Hi, I'm Deepak",
   tagline: "I build practical web applications with JavaScript and the MERN stack.",
-  bio: "Full Stack Developer with a background in Mechanical Engineering and CNC machine programming. Through intensive self-learning and technical reviews, I transitioned into software development, learning programming fundamentals and building practical applications with Node.js, Express, MongoDB, and React.",
+  bio: "Full Stack Developer with a background in Mechanical Engineering and CNC machine operation & programming. Through intensive self-learning and technical reviews, I transitioned into software development, learning programming fundamentals and building practical applications with Node.js, Express, MongoDB, and React.",
   email: "deepakmv964@gmail.com",
   phone: "+91 7306203252",
   location: "Kerala, India",

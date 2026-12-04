@@ -55,7 +55,7 @@ export default function Footer() {
           </div>
 
           <p className="footer-bio">
-            Full Stack Developer with a background in mechanical engineering & CNC operations, transitioned into web application development through rigorous self-learning.
+            Full Stack Developer with a background in mechanical engineering and CNC machine operation & programming, transitioned into web application development through rigorous self-learning.
           </p>
 
           <div className="footer-status-pill">
